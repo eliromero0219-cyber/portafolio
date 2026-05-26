@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Elisa Romero</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#f4f6f9;
+            color:#333;
+            line-height:1.7;
+        }
+
+        header{
+            background:linear-gradient(135deg,#4f46e5,#312e81);
+            color:white;
+            text-align:center;
+            padding:80px 20px;
+        }
+
+        header h1{
+            font-size:55px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:22px;
+            opacity:0.9;
+        }
+
+        nav{
+            background:#312e81;
+            padding:15px;
+            text-align:center;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#c7d2fe;
+        }
+
+        section{
+            max-width:1050px;
+            margin:40px auto;
+            background:white;
+            padding:35px;
+            border-radius:15px;
+            box-shadow:0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#4f46e5;
+            margin-bottom:20px;
+            font-size:32px;
+        }
+
+        .info p{
+            margin-bottom:18px;
+            text-align:justify;
+        }
+
+        .skills{
+            display:flex;
+            flex-wrap:wrap;
+            gap:12px;
+        }
+
+        .skill{
+            background:#4f46e5;
+            color:white;
+            padding:10px 18px;
+            border-radius:25px;
+            transition:0.3s;
+        }
+
+        .skill:hover{
+            background:#312e81;
+            transform:scale(1.05);
+        }
+
+        .projects{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#eef2ff;
+            padding:20px;
+            border-radius:12px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+            box-shadow:0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .card h3{
+            margin-bottom:10px;
+            color:#312e81;
+        }
+
+        #contacto p{
+            margin-bottom:10px;
+            font-size:18px;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#312e81;
+            color:white;
+            margin-top:40px;
+        }
+
+        @media(max-width:768px){
+
+            header h1{
+                font-size:38px;
+            }
+
+            header p{
+                font-size:18px;
+            }
+
+            nav a{
+                display:block;
+                margin:10px 0;
+            }
+
+            section{
+                margin:20px;
+                padding:25px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Elisa Romero</h1>
+        <p>Estudiante de Desarrollo de Software</p>
+    </header>
+
+    <nav>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="sobre-mi">
+
+        <h2>Sobre mí</h2>
+
+        <div class="info">
+
+            <p>
+                Actualmente curso mis estudios de bachillerato, enfocándome en ampliar
+                mis conocimientos y desarrollar competencias que me preparen para mi futuro profesional.
+            </p>
+
+            <p>
+                Durante mi formación he fortalecido habilidades como el trabajo en equipo,
+                la responsabilidad, la resolución de problemas y el manejo de herramientas digitales.
+            </p>
+
+            <p>
+                <strong>Perfil profesional:</strong><br><br>
+                • Responsable y organizada<br>
+                • Facilidad de aprendizaje<br>
+                • Buena comunicación y trabajo en equipo<br>
+                • Creatividad e iniciativa<br>
+                • Adaptabilidad y compromiso<br>
+                • Manejo básico de herramientas digitales y académicas
+            </p>
+
+            <p>
+                <strong>Objetivo profesional:</strong><br><br>
+                Continuar creciendo académica y profesionalmente,
+                adquiriendo experiencia y desarrollando habilidades
+                que me permitan contribuir de manera positiva
+                en cada oportunidad laboral o proyecto.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="habilidades">
+
+        <h2>Habilidades</h2>
+
+        <div class="skills">
+
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">PHP</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">Canva</div>
+            <div class="skill">Diseño Web</div>
+            <div class="skill">Inglés</div>
+
+        </div>
+
+    </section>
+
+    <section id="proyectos">
+
+        <h2>Proyectos</h2>
+
+        <div class="projects">
+
+            <div class="card">
+                <h3>Sistema Bancario</h3>
+                <p>
+                    Proyecto desarrollado con PHP y MySQL para realizar transferencias,
+                    login y control de usuarios.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>CCAMarket</h3>
+                <p>
+                    Base de datos y sistema administrativo para gestionar productos,
+                    empleados y ventas.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Portafolio Digital</h3>
+                <p>
+                    Sitio web personal para mostrar habilidades, proyectos y experiencia
+                    como desarrolladora.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Tayacan</h3>
+                <p>
+                    Sistema administrativo y base de datos para gestionar pedidos,
+                    empleados y ventas.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Sugar Bloom Café</h3>
+                <p>
+                    Sistema administrativo para gestionar pedidos,
+                    facturación y registro de ventas.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Certificaciones de Inglés</h3>
+                <p>
+                    Cursos y certificaciones enfocadas en el aprendizaje
+                    y fortalecimiento del idioma inglés.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contacto">
+
+        <h2>Contacto</h2>
+
+        <p><strong>Correo:</strong> eliromero0219@email.com</p>
+        <p><strong>Ubicación:</strong> El Salvador</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Elisa Romero | Portafolio Personal</p>
+    </footer>
+
+</body>
+</html>
